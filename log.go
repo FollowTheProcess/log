@@ -6,7 +6,7 @@
 //
 // log emphasises simplicity and efficiency so there aren't too many knobs to twiddle, you just get a consistent,
 // easy to use, simple logger with minimal overhead.
-package log // import "go.followtheprocess.codes/log"
+package log
 
 import (
 	"io"

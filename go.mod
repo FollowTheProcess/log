@@ -1,6 +1,6 @@
 module go.followtheprocess.codes/log
 
-go 1.26
+go 1.27
 
 ignore (
 	./docs
